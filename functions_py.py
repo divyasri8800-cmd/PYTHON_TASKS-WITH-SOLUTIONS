@@ -207,18 +207,13 @@ words = ["hello", "python"]
 result = list(map(lambda x: x.upper(), words))
 print(result)
 
-#12. Lambda with reduce() to find sum of list.
-
-#13. Lambda with reduce() to find product of list.
 
 #14. Lambda to check string length > 5.
 check = lambda x: len(x) > 5
 print(check("Python"))
 
 
-##Recursion tasks
 
-#1. Print numbers from 1 to n using recursion.
 
 
 
